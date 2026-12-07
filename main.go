@@ -1,10 +1,10 @@
 /*
-Copyright © 2021 Mihalis Tsoukalos <mihalistsoukalos@gmail.com>
+Copyright © 2026 Dmitry Kornev <kodmandvl>
 */
 
 package main
 
-import "github.com/mactsouk/go-cobra/cmd"
+import "github.com/kodmandvl/go-cobra/cmd"
 
 func main() {
 	cmd.Execute()
