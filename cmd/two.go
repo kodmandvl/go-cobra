@@ -29,5 +29,5 @@ var twoCmd = &cobra.Command{
 
 func init() {
 	rootCmd.AddCommand(twoCmd)
-	twoCmd.Flags().StringP("username", "u", "Mike", "Username value")
+	twoCmd.Flags().StringP("username", "u", "Dimka", "Username value")
 }
